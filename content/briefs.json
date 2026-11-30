@@ -34,5 +34,23 @@
   "type": "Statistical report",
   "status": "published",
   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1992–2025) for private credit, broad money, interest rates and growth. The report compares Bangladesh with peer countries on 4 indicators."
+ },
+ {
+  "slug": "reserves-and-external-vulnerability-2026-11-14",
+  "title": "Reserves and external vulnerability in Bangladesh",
+  "date": "2026-11-30",
+  "topic": "External sector",
+  "type": "Statistical report",
+  "status": "published",
+  "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2025) for reserves, exports, imports, debt service and the exchange rate. The report compares Bangladesh with peer countries on 5 indicators."
+ },
+ {
+  "slug": "trade-and-export-concentration-2026-11-14",
+  "title": "Trade openness and export performance in Bangladesh",
+  "date": "2026-11-30",
+  "topic": "External sector",
+  "type": "Statistical report",
+  "status": "published",
+  "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2025) for exports, imports, manufacturing and growth. The report compares Bangladesh with peer countries on 4 indicators."
  }
 ]

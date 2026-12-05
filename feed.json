@@ -1,6 +1,14 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-05",
  "briefs": [
+  {
+   "title": "Labor and wages in Bangladesh: latest official data and model results",
+   "date": "2026-12-05",
+   "topic": "Labor and wages",
+   "summary": "Official figures on labor and wages for 1995–2025 with vector autoregression results. Unemployment, % of labour force (modelled ILO estimate): 3.78 in 2025 (3.63 in 2024).",
+   "url": "https://bcqp.github.io/center/briefs/labor-wages-2026-12-05.html",
+   "image": "https://bcqp.github.io/center/briefs/labor-wages-2026-12-05/fig1_stylised_facts.png"
+  },
   {
    "title": "Reserves and external vulnerability in Bangladesh",
    "date": "2026-11-30",
@@ -40,14 +48,6 @@
    "summary": "Inflation rose to 10.5% in 2024 while lending rates stayed below it in each of the four years from 2022 to 2025. Nine econometric estimates, using 13 official macro variables, find a positive but imprecisely estimated pass-through from Taka depreciation to inflation.",
    "url": "https://bcqp.github.io/center/briefs/inflation-taka-and-policy-stance-2026-11-14.html",
    "image": "https://bcqp.github.io/center/briefs/inflation-taka-and-policy-stance-2026-11-14/fig1_stylised_facts.png"
-  },
-  {
-   "title": "Money growth and prices in Bangladesh",
-   "date": "2026-11-14",
-   "topic": "Monetary policy",
-   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1992–2025) for money, credit, interest rates, prices and growth. The report compares Bangladesh with peer countries on 4 indicators.",
-   "url": "https://bcqp.github.io/center/briefs/money-and-prices-2026-11-14.html",
-   "image": "https://bcqp.github.io/center/briefs/money-and-prices-2026-11-14/fig1_stylised_facts.png"
   }
  ]
 }

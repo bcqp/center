@@ -45,7 +45,7 @@ jobs:
         run: |
           if [ -z "$(git status --porcelain briefs content)" ]; then echo "nothing produced"; exit 0; fi
           git config user.name "bcqp-pipeline"; git config user.email "pipeline@users.noreply.github.com"
-          git add -A -- briefs content assets sitemap.xml index.html feed.json
+          git add -A
           git commit -m "Weekly brief (auto-published)"
           git pull --rebase origin main
           git push origin HEAD:main

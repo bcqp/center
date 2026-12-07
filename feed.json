@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-07",
  "briefs": [
+  {
+   "title": "Foreign direct investment in Bangladesh: is the economy attracting capital?",
+   "date": "2026-12-07",
+   "topic": "External sector",
+   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2025) for FDI, investment, exports and growth. The report compares Bangladesh with peer countries on 5 indicators.",
+   "url": "https://bcqp.github.io/center/briefs/foreign-direct-investment-2026-11-14.html",
+   "image": "https://bcqp.github.io/center/briefs/foreign-direct-investment-2026-11-14/fig1_stylised_facts.png"
+  },
+  {
+   "title": "External debt and debt service in Bangladesh",
+   "date": "2026-12-07",
+   "topic": "Public finance",
+   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2025) for external debt, debt service, reserves and growth. The report compares Bangladesh with peer countries on 5 indicators.",
+   "url": "https://bcqp.github.io/center/briefs/external-debt-and-debt-service-2026-11-14.html",
+   "image": "https://bcqp.github.io/center/briefs/external-debt-and-debt-service-2026-11-14/fig1_stylised_facts.png"
+  },
   {
    "title": "Labor and wages in Bangladesh: latest official data and model results",
    "date": "2026-12-05",
@@ -32,22 +48,6 @@
    "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2025) for investment, savings, FDI and growth. The report compares Bangladesh with peer countries on 5 indicators.",
    "url": "https://bcqp.github.io/center/briefs/growth-and-investment-2026-11-14.html",
    "image": "https://bcqp.github.io/center/briefs/growth-and-investment-2026-11-14/fig1_stylised_facts.png"
-  },
-  {
-   "title": "Private credit and the banking system in Bangladesh: depth, cost and growth",
-   "date": "2026-11-23",
-   "topic": "Finance and credit",
-   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1992–2025) for private credit, broad money, interest rates and growth. The report compares Bangladesh with peer countries on 4 indicators.",
-   "url": "https://bcqp.github.io/center/briefs/private-credit-and-banking-2026-11-14.html",
-   "image": "https://bcqp.github.io/center/briefs/private-credit-and-banking-2026-11-14/fig1_stylised_facts.png"
-  },
-  {
-   "title": "Inflation, the Taka and the stance of policy in Bangladesh, 1992–2025",
-   "date": "2026-11-14",
-   "topic": "Monetary policy",
-   "summary": "Inflation rose to 10.5% in 2024 while lending rates stayed below it in each of the four years from 2022 to 2025. Nine econometric estimates, using 13 official macro variables, find a positive but imprecisely estimated pass-through from Taka depreciation to inflation.",
-   "url": "https://bcqp.github.io/center/briefs/inflation-taka-and-policy-stance-2026-11-14.html",
-   "image": "https://bcqp.github.io/center/briefs/inflation-taka-and-policy-stance-2026-11-14/fig1_stylised_facts.png"
   }
  ]
 }

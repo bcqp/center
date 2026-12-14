@@ -1,0 +1,1436 @@
+{
+ "topic": "labor-wages",
+ "model": {
+  "id": "var",
+  "spec": {
+   "vars": [
+    "unemp",
+    "gdp",
+    "infl"
+   ],
+   "time": "year",
+   "transform": "levels",
+   "max_lags": 2,
+   "horizon": 8
+  }
+ },
+ "variables": [
+  {
+   "id": "unemp",
+   "label": "Unemployment, % of labour force (modelled ILO estimate)",
+   "source": "worldbank",
+   "code": "SL.UEM.TOTL.ZS"
+  },
+  {
+   "id": "gdp",
+   "label": "Real GDP growth, annual %",
+   "source": "worldbank",
+   "code": "NY.GDP.MKTP.KD.ZG"
+  },
+  {
+   "id": "infl",
+   "label": "CPI inflation, annual %",
+   "source": "worldbank",
+   "code": "FP.CPI.TOTL.ZG"
+  }
+ ],
+ "retrieved": "2026-12-14",
+ "result": {
+  "model": "var",
+  "title": "Vector autoregression",
+  "nobs": 29,
+  "summary": [
+   {
+    "label": "Observations",
+    "value": 29
+   },
+   {
+    "label": "Lags",
+    "value": 2
+   },
+   {
+    "label": "Variables",
+    "value": 3
+   },
+   {
+    "label": "AIC",
+    "value": 0.1435
+   },
+   {
+    "label": "BIC",
+    "value": 1.1336
+   },
+   {
+    "label": "Stable",
+    "value": "yes"
+   }
+  ],
+  "tables": [
+   {
+    "title": "Lag-order selection",
+    "columns": [
+     "Lags",
+     "AIC",
+     "BIC",
+     "HQIC",
+     "FPE"
+    ],
+    "rows": [
+     [
+      0,
+      1.1776,
+      1.319,
+      1.2219,
+      3.2468
+     ],
+     [
+      1,
+      0.2943,
+      0.8601,
+      0.4715,
+      1.3494
+     ],
+     [
+      2,
+      0.1435,
+      1.1336,
+      0.4536,
+      1.1884
+     ]
+    ],
+    "note": "Selected by AIC: 2 lag(s)."
+   },
+   {
+    "title": "Equation: unemp",
+    "columns": [
+     "Variable",
+     "Coef.",
+     "Std. err.",
+     "t",
+     "p-value",
+     "95% CI low",
+     "95% CI high"
+    ],
+    "rows": [
+     [
+      "const",
+      0.838867,
+      0.637419,
+      1.316,
+      0.2017,
+      -0.483059,
+      2.160794
+     ],
+     [
+      "L1.unemp",
+      0.776655,
+      0.187003,
+      4.1532,
+      0.0004,
+      0.388834,
+      1.164475
+     ],
+     [
+      "L1.gdp",
+      0.104763,
+      0.091364,
+      1.1467,
+      0.2638,
+      -0.084715,
+      0.294241
+     ],
+     [
+      "L1.infl",
+      0.023086,
+      0.042261,
+      0.5463,
+      0.5904,
+      -0.064558,
+      0.11073
+     ],
+     [
+      "L2.unemp",
+      -0.319607,
+      0.190579,
+      -1.677,
+      0.1077,
+      -0.714843,
+      0.075629
+     ],
+     [
+      "L2.gdp",
+      0.179639,
+      0.089821,
+      2.0,
+      0.058,
+      -0.006639,
+      0.365916
+     ],
+     [
+      "L2.infl",
+      -0.065688,
+      0.042437,
+      -1.5479,
+      0.1359,
+      -0.153697,
+      0.022322
+     ]
+    ]
+   },
+   {
+    "title": "Equation: gdp",
+    "columns": [
+     "Variable",
+     "Coef.",
+     "Std. err.",
+     "t",
+     "p-value",
+     "95% CI low",
+     "95% CI high"
+    ],
+    "rows": [
+     [
+      "const",
+      1.992209,
+      1.575887,
+      1.2642,
+      0.2194,
+      -1.275979,
+      5.260398
+     ],
+     [
+      "L1.unemp",
+      0.476377,
+      0.462326,
+      1.0304,
+      0.314,
+      -0.482429,
+      1.435182
+     ],
+     [
+      "L1.gdp",
+      0.251414,
+      0.225879,
+      1.113,
+      0.2777,
+      -0.217031,
+      0.719859
+     ],
+     [
+      "L1.infl",
+      -0.0001,
+      0.104482,
+      -0.001,
+      0.9992,
+      -0.216782,
+      0.216582
+     ],
+     [
+      "L2.unemp",
+      0.277015,
+      0.471166,
+      0.5879,
+      0.5626,
+      -0.700123,
+      1.254154
+     ],
+     [
+      "L2.gdp",
+      -0.146982,
+      0.222064,
+      -0.6619,
+      0.5149,
+      -0.607513,
+      0.31355
+     ],
+     [
+      "L2.infl",
+      0.022166,
+      0.104917,
+      0.2113,
+      0.8346,
+      -0.195419,
+      0.239751
+     ]
+    ]
+   },
+   {
+    "title": "Equation: infl",
+    "columns": [
+     "Variable",
+     "Coef.",
+     "Std. err.",
+     "t",
+     "p-value",
+     "95% CI low",
+     "95% CI high"
+    ],
+    "rows": [
+     [
+      "const",
+      3.619524,
+      2.23618,
+      1.6186,
+      0.1198,
+      -1.018029,
+      8.257076
+     ],
+     [
+      "L1.unemp",
+      -1.670114,
+      0.65604,
+      -2.5458,
+      0.0184,
+      -3.030657,
+      -0.309571
+     ],
+     [
+      "L1.gdp",
+      -0.389203,
+      0.320522,
+      -1.2143,
+      0.2375,
+      -1.053926,
+      0.275519
+     ],
+     [
+      "L1.infl",
+      0.451766,
+      0.148259,
+      3.0471,
+      0.0059,
+      0.144295,
+      0.759236
+     ],
+     [
+      "L2.unemp",
+      2.449654,
+      0.668584,
+      3.6639,
+      0.0014,
+      1.063096,
+      3.836212
+     ],
+     [
+      "L2.gdp",
+      -0.051458,
+      0.315108,
+      -0.1633,
+      0.8718,
+      -0.704952,
+      0.602036
+     ],
+     [
+      "L2.infl",
+      -0.049465,
+      0.148877,
+      -0.3323,
+      0.7428,
+      -0.358218,
+      0.259287
+     ]
+    ]
+   },
+   {
+    "title": "Granger causality tests",
+    "columns": [
+     "Test",
+     "Statistic",
+     "p-value",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "gdp -> unemp",
+      3.2048,
+      0.047,
+      "F(2, 66); H0: gdp does not Granger-cause unemp"
+     ],
+     [
+      "infl -> unemp",
+      1.1986,
+      0.3081,
+      "F(2, 66); H0: infl does not Granger-cause unemp"
+     ],
+     [
+      "unemp -> gdp",
+      2.4546,
+      0.0937,
+      "F(2, 66); H0: unemp does not Granger-cause gdp"
+     ],
+     [
+      "infl -> gdp",
+      0.025,
+      0.9753,
+      "F(2, 66); H0: infl does not Granger-cause gdp"
+     ],
+     [
+      "unemp -> infl",
+      6.7302,
+      0.0022,
+      "F(2, 66); H0: unemp does not Granger-cause infl"
+     ],
+     [
+      "gdp -> infl",
+      0.8172,
+      0.4461,
+      "F(2, 66); H0: gdp does not Granger-cause infl"
+     ]
+    ]
+   },
+   {
+    "title": "Residual diagnostics and stability",
+    "columns": [
+     "Test",
+     "Statistic",
+     "p-value",
+     "Detail"
+    ],
+    "rows": [
+     [
+      "Portmanteau whiteness (36 df)",
+      25.971,
+      0.8913,
+      "H0: no residual autocorrelation"
+     ],
+     [
+      "Jarque-Bera normality (system)",
+      12.1781,
+      0.0581,
+      "H0: normal residuals"
+     ],
+     [
+      "Stability: smallest root modulus",
+      1.5519,
+      null,
+      "stable if every root lies outside the unit circle (modulus > 1)"
+     ]
+    ]
+   },
+   {
+    "title": "Forecast-error variance decomposition at horizon 8 (%)",
+    "columns": [
+     "Variable",
+     "unemp",
+     "gdp",
+     "infl"
+    ],
+    "rows": [
+     [
+      "unemp",
+      59.17,
+      37.96,
+      2.87
+     ],
+     [
+      "gdp",
+      13.54,
+      85.77,
+      0.69
+     ],
+     [
+      "infl",
+      25.15,
+      20.25,
+      54.59
+     ]
+    ],
+    "note": "Rows: variable forecast; columns: share explained by each shock (Cholesky, in the order the variables were chosen)."
+   }
+  ],
+  "charts": [
+   {
+    "title": "Response of unemp to a shock in unemp",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       0.455181,
+       0.332094,
+       0.112413,
+       0.110216,
+       0.136003,
+       0.08011,
+       0.029339,
+       0.023781,
+       0.023297
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "unemp",
+    "kind": "line",
+    "band": {
+     "lo": [
+      0.338035,
+      0.144209,
+      -0.113464,
+      -0.125223,
+      -0.068272,
+      -0.103795,
+      -0.132869,
+      -0.114899,
+      -0.097462
+     ],
+     "hi": [
+      0.572326,
+      0.519979,
+      0.33829,
+      0.345655,
+      0.340277,
+      0.264016,
+      0.191546,
+      0.162461,
+      0.144057
+     ]
+    }
+   },
+   {
+    "title": "Response of gdp to a shock in unemp",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       -0.126144,
+       0.185159,
+       0.341592,
+       0.184877,
+       0.082488,
+       0.101715,
+       0.094994,
+       0.047056,
+       0.021362
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "gdp",
+    "kind": "line",
+    "band": {
+     "lo": [
+      -0.534437,
+      -0.230058,
+      -0.031673,
+      -0.171963,
+      -0.175451,
+      -0.148944,
+      -0.114571,
+      -0.127392,
+      -0.122137
+     ],
+     "hi": [
+      0.282149,
+      0.600375,
+      0.714856,
+      0.541718,
+      0.340427,
+      0.352374,
+      0.30456,
+      0.221505,
+      0.164862
+     ]
+    }
+   },
+   {
+    "title": "Response of infl to a shock in unemp",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       -0.355584,
+       -0.871749,
+       0.11859,
+       0.579992,
+       0.257922,
+       0.089063,
+       0.183011,
+       0.18331,
+       0.082711
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "infl",
+    "kind": "line",
+    "band": {
+     "lo": [
+      -0.92953,
+      -1.557891,
+      -0.580261,
+      -0.091533,
+      -0.306035,
+      -0.38608,
+      -0.23302,
+      -0.120488,
+      -0.173966
+     ],
+     "hi": [
+      0.218361,
+      -0.185608,
+      0.817441,
+      1.251517,
+      0.82188,
+      0.564207,
+      0.599043,
+      0.487109,
+      0.339388
+     ]
+    }
+   },
+   {
+    "title": "Response of unemp to a shock in gdp",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       0.0,
+       0.113449,
+       0.31726,
+       0.276138,
+       0.144553,
+       0.104647,
+       0.101181,
+       0.068027,
+       0.032925
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "unemp",
+    "kind": "line",
+    "band": {
+     "lo": [
+      0.0,
+      -0.090278,
+      0.034651,
+      -0.015361,
+      -0.133355,
+      -0.161693,
+      -0.127647,
+      -0.127859,
+      -0.134381
+     ],
+     "hi": [
+      0.0,
+      0.317177,
+      0.599869,
+      0.567637,
+      0.422461,
+      0.370987,
+      0.330009,
+      0.263912,
+      0.20023
+     ]
+    }
+   },
+   {
+    "title": "Response of gdp to a shock in gdp",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       1.118247,
+       0.281159,
+       -0.043133,
+       0.119198,
+       0.242979,
+       0.178153,
+       0.100728,
+       0.085056,
+       0.073027
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "gdp",
+    "kind": "line",
+    "band": {
+     "lo": [
+      0.830455,
+      -0.221511,
+      -0.578298,
+      -0.270941,
+      -0.095069,
+      -0.134288,
+      -0.186659,
+      -0.158171,
+      -0.123902
+     ],
+     "hi": [
+      1.40604,
+      0.78383,
+      0.492032,
+      0.509336,
+      0.581027,
+      0.490594,
+      0.388116,
+      0.328283,
+      0.269956
+     ]
+    }
+   },
+   {
+    "title": "Response of infl to a shock in gdp",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       -0.160355,
+       -0.507669,
+       -0.57786,
+       -0.485574,
+       0.081041,
+       0.394951,
+       0.271907,
+       0.142295,
+       0.146794
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "infl",
+    "kind": "line",
+    "band": {
+     "lo": [
+      -0.725453,
+      -1.269334,
+      -1.525165,
+      -1.328743,
+      -0.623802,
+      -0.262848,
+      -0.217072,
+      -0.260576,
+      -0.211268
+     ],
+     "hi": [
+      0.404743,
+      0.253997,
+      0.369446,
+      0.357595,
+      0.785885,
+      1.052749,
+      0.760886,
+      0.545167,
+      0.504856
+     ]
+    }
+   },
+   {
+    "title": "Response of unemp to a shock in infl",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       0.0,
+       0.035748,
+       -0.057819,
+       -0.092791,
+       -0.050198,
+       -0.025502,
+       -0.029368,
+       -0.025409,
+       -0.012557
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "unemp",
+    "kind": "line",
+    "band": {
+     "lo": [
+      0.0,
+      -0.092844,
+      -0.227368,
+      -0.273656,
+      -0.216135,
+      -0.182261,
+      -0.155427,
+      -0.120913,
+      -0.086038
+     ],
+     "hi": [
+      0.0,
+      0.164341,
+      0.111731,
+      0.088074,
+      0.115739,
+      0.131256,
+      0.096692,
+      0.070095,
+      0.060923
+     ]
+    }
+   },
+   {
+    "title": "Response of gdp to a shock in infl",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       0.0,
+       -0.000155,
+       0.051244,
+       0.010754,
+       -0.061084,
+       -0.061892,
+       -0.03057,
+       -0.0216,
+       -0.023342
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "gdp",
+    "kind": "line",
+    "band": {
+     "lo": [
+      0.0,
+      -0.317259,
+      -0.27934,
+      -0.238364,
+      -0.224629,
+      -0.227875,
+      -0.177974,
+      -0.132841,
+      -0.106726
+     ],
+     "hi": [
+      0.0,
+      0.316949,
+      0.381828,
+      0.259871,
+      0.102461,
+      0.10409,
+      0.116835,
+      0.089641,
+      0.060043
+     ]
+    }
+   },
+   {
+    "title": "Response of infl to a shock in infl",
+    "x": [
+     0.0,
+     1.0,
+     2.0,
+     3.0,
+     4.0,
+     5.0,
+     6.0,
+     7.0,
+     8.0
+    ],
+    "series": [
+     {
+      "name": "response",
+      "y": [
+       1.54848,
+       0.69955,
+       0.179794,
+       0.210819,
+       0.092861,
+       -0.088724,
+       -0.097821,
+       -0.038145,
+       -0.031919
+      ]
+     }
+    ],
+    "xlabel": "horizon",
+    "ylabel": "infl",
+    "kind": "line",
+    "band": {
+     "lo": [
+      1.149962,
+      0.2149,
+      -0.405725,
+      -0.320688,
+      -0.310669,
+      -0.420808,
+      -0.331777,
+      -0.222976,
+      -0.22818
+     ],
+     "hi": [
+      1.946998,
+      1.1842,
+      0.765312,
+      0.742325,
+      0.496391,
+      0.243359,
+      0.136135,
+      0.146686,
+      0.164342
+     ]
+    }
+   }
+  ],
+  "notes": [
+   "Orthogonalised impulse responses use the Cholesky ordering of the variable list; bands are \u00b11.96 asymptotic standard errors."
+  ],
+  "estimation_output": [
+   {
+    "title": "Estimation summary",
+    "columns": [
+     "Item",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Method",
+      "Vector autoregression (OLS)"
+     ],
+     [
+      "Statistics refer to",
+      "Equation: unemp"
+     ]
+    ]
+   },
+   {
+    "title": "Estimation statistics",
+    "columns": [
+     "Statistic",
+     "Value",
+     "Statistic",
+     "Value"
+    ],
+    "rows": [
+     [
+      "Log likelihood",
+      -104.5279,
+      "Included observations",
+      29
+     ],
+     [
+      "",
+      "",
+      "Estimated parameters",
+      21
+     ],
+     [
+      "",
+      "",
+      "Akaike info criterion",
+      8.657098
+     ],
+     [
+      "",
+      "",
+      "Schwarz criterion",
+      9.647209
+     ],
+     [
+      "",
+      "",
+      "Hannan-Quinn criter.",
+      8.967189
+     ],
+     [
+      "",
+      "",
+      "AIC (total)",
+      251.0558
+     ],
+     [
+      "",
+      "",
+      "BIC (total)",
+      279.7691
+     ]
+    ],
+    "note": "Information criteria per observation: -2 lnL/n + penalty/n; totals: -2 lnL + penalty."
+   },
+   {
+    "title": "Correlogram of residuals",
+    "columns": [
+     "Lag",
+     "AC",
+     "PAC",
+     "Q-stat",
+     "Prob"
+    ],
+    "rows": [
+     [
+      1,
+      -0.0391,
+      -0.0391,
+      0.1376,
+      0.7107
+     ],
+     [
+      2,
+      -0.0122,
+      -0.0137,
+      0.1511,
+      0.9272
+     ],
+     [
+      3,
+      0.0884,
+      0.0876,
+      0.872,
+      0.8322
+     ],
+     [
+      4,
+      -0.0354,
+      -0.029,
+      0.9888,
+      0.9115
+     ],
+     [
+      5,
+      0.0528,
+      0.053,
+      1.2524,
+      0.9398
+     ],
+     [
+      6,
+      -0.1133,
+      -0.1195,
+      2.4798,
+      0.8707
+     ],
+     [
+      7,
+      -0.0362,
+      -0.0375,
+      2.6063,
+      0.9189
+     ],
+     [
+      8,
+      0.1106,
+      0.0972,
+      3.8062,
+      0.8742
+     ],
+     [
+      9,
+      -0.0436,
+      -0.0142,
+      3.9948,
+      0.9118
+     ],
+     [
+      10,
+      -0.0253,
+      -0.0288,
+      4.059,
+      0.9446
+     ],
+     [
+      11,
+      0.0587,
+      0.0488,
+      4.4105,
+      0.9563
+     ],
+     [
+      12,
+      -0.1212,
+      -0.1226,
+      5.927,
+      0.9197
+     ]
+    ],
+    "note": "Q-stat: Ljung-Box statistic up to each lag, chi-squared with that many df (no adjustment for estimated ARMA terms). Approximate 95% band for AC and PAC: +/- 0.2144."
+   }
+  ],
+  "guide": "time-series-guide/var.html",
+  "engine": "1.6.7",
+  "header": [
+   {
+    "label": "Model",
+    "value": "Vector autoregression (VAR)"
+   },
+   {
+    "label": "Group",
+    "value": "Time series"
+   },
+   {
+    "label": "Time variable",
+    "value": "year"
+   },
+   {
+    "label": "Observations used",
+    "value": "29"
+   },
+   {
+    "label": "Sample",
+    "value": "1995 to 2025"
+   },
+   {
+    "label": "Variables (Cholesky order)",
+    "value": "unemp, gdp, infl"
+   },
+   {
+    "label": "Transformation",
+    "value": "Levels (as given)"
+   },
+   {
+    "label": "Maximum lag for selection",
+    "value": "2"
+   },
+   {
+    "label": "Lag selection",
+    "value": "AIC"
+   },
+   {
+    "label": "IRF horizon",
+    "value": "8"
+   }
+  ],
+  "test_reports": [
+   {
+    "name": "gdp -> unemp",
+    "h0": "gdp does not Granger-cause unemp",
+    "h1": "Granger causality",
+    "decision": "Reject H0 at the 5% level (p = 0.0470).",
+    "kind": "info",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 3.2048,
+      "dist": "not stated",
+      "p": 0.047,
+      "crit": []
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Note",
+      "F(2, 66)"
+     ],
+     [
+      "Reported in",
+      "Granger causality tests"
+     ]
+    ]
+   },
+   {
+    "name": "infl -> unemp",
+    "h0": "infl does not Granger-cause unemp",
+    "h1": "Granger causality",
+    "decision": "Do not reject H0 at the 10% level (p = 0.3081).",
+    "kind": "info",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 1.1986,
+      "dist": "F(2, 66)",
+      "p": 0.3081,
+      "crit": [
+       2.3848183263406666,
+       3.1359179344945782,
+       4.941980848125281
+      ]
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Note",
+      "F(2, 66)"
+     ],
+     [
+      "Reported in",
+      "Granger causality tests"
+     ]
+    ]
+   },
+   {
+    "name": "unemp -> gdp",
+    "h0": "unemp does not Granger-cause gdp",
+    "h1": "Granger causality",
+    "decision": "Reject H0 at the 10% level (p = 0.0937).",
+    "kind": "info",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 2.4546,
+      "dist": "F(2, 66)",
+      "p": 0.0937,
+      "crit": [
+       2.3848183263406666,
+       3.1359179344945782,
+       4.941980848125281
+      ]
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Note",
+      "F(2, 66)"
+     ],
+     [
+      "Reported in",
+      "Granger causality tests"
+     ]
+    ]
+   },
+   {
+    "name": "infl -> gdp",
+    "h0": "infl does not Granger-cause gdp",
+    "h1": "Granger causality",
+    "decision": "Do not reject H0 at the 10% level (p = 0.9753).",
+    "kind": "info",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 0.025,
+      "dist": "F(2, 66)",
+      "p": 0.9753,
+      "crit": [
+       2.3848183263406666,
+       3.1359179344945782,
+       4.941980848125281
+      ]
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Note",
+      "F(2, 66)"
+     ],
+     [
+      "Reported in",
+      "Granger causality tests"
+     ]
+    ]
+   },
+   {
+    "name": "unemp -> infl",
+    "h0": "unemp does not Granger-cause infl",
+    "h1": "Granger causality",
+    "decision": "Reject H0 at the 1% level (p = 0.0022).",
+    "kind": "info",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 6.7302,
+      "dist": "not stated",
+      "p": 0.0022,
+      "crit": []
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Note",
+      "F(2, 66)"
+     ],
+     [
+      "Reported in",
+      "Granger causality tests"
+     ]
+    ]
+   },
+   {
+    "name": "gdp -> infl",
+    "h0": "gdp does not Granger-cause infl",
+    "h1": "Granger causality",
+    "decision": "Do not reject H0 at the 10% level (p = 0.4461).",
+    "kind": "info",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 0.8172,
+      "dist": "F(2, 66)",
+      "p": 0.4461,
+      "crit": [
+       2.3848183263406666,
+       3.1359179344945782,
+       4.941980848125281
+      ]
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Note",
+      "F(2, 66)"
+     ],
+     [
+      "Reported in",
+      "Granger causality tests"
+     ]
+    ]
+   },
+   {
+    "name": "Portmanteau whiteness (36 df)",
+    "h0": "no residual autocorrelation",
+    "h1": "the residuals are serially correlated",
+    "decision": "Do not reject H0 at the 10% level (p = 0.8913).",
+    "kind": "ok",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 25.970953285057554,
+      "dist": "chi2(36)",
+      "p": 0.8912615710671437,
+      "crit": [
+       47.21217389493738,
+       50.99846016571065,
+       58.61921450168706
+      ]
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Reported in",
+      "Residual diagnostics and stability"
+     ]
+    ]
+   },
+   {
+    "name": "Jarque-Bera normality (system)",
+    "h0": "normal residuals",
+    "h1": "the residuals are not normally distributed",
+    "decision": "Reject H0 at the 10% level (p = 0.0581).",
+    "kind": "warn",
+    "rows": [
+     {
+      "label": "Statistic",
+      "stat": 12.178129134181784,
+      "dist": "chi2(6)",
+      "p": 0.058110915140959264,
+      "crit": [
+       10.644640675668422,
+       12.591587243743977,
+       16.811893829770927
+      ]
+     }
+    ],
+    "aux": null,
+    "extra": [
+     [
+      "Reported in",
+      "Residual diagnostics and stability"
+     ]
+    ]
+   },
+   {
+    "name": "Ljung-Box Q test on the residuals (12 lags)",
+    "h0": "no residual autocorrelation up to lag 12",
+    "h1": "residual autocorrelation",
+    "rows": [
+     {
+      "label": "Q-stat (12 lags)",
+      "stat": 5.926969685952048,
+      "dist": "chi2(12)",
+      "p": 0.9197185760585941,
+      "crit": [
+       18.54934778670325,
+       21.02606981748307,
+       26.216967305535853
+      ]
+     }
+    ],
+    "decision": "Do not reject H0 at the 10% level (p = 0.9197).",
+    "kind": "ok",
+    "aux": null,
+    "extra": [
+     [
+      "Approximate 95% band for AC and PAC",
+      "+/- 0.2144"
+     ]
+    ]
+   }
+  ],
+  "log": "============================================================================================\n  Open Econometric Systems 1.6.7   |   Vector autoregression\n============================================================================================\n\nMODEL SETUP\n--------------------------------------------------------------------------------------------\nModel                      : Vector autoregression (VAR)\nGroup                      : Time series\nTime variable              : year\nObservations used          : 29\nSample                     : 1995 to 2025\nVariables (Cholesky order) : unemp, gdp, infl\nTransformation             : Levels (as given)\nMaximum lag for selection  : 2\nLag selection              : AIC\nIRF horizon                : 8\n\nKEY STATISTICS\n--------------------------------------------------------------------------------------------\nObservations                                        29\nLags                                                 2\nVariables                                            3\nAIC                                             0.1435\nBIC                                             1.1336\nStable                                             yes\n\nESTIMATION OUTPUT\n============================================================================================\nEstimation summary\n------------------------------------------------\nItem                 Value                      \n------------------------------------------------\nMethod               Vector autoregression (OLS)\nStatistics refer to  Equation: unemp            \n------------------------------------------------\n\nEstimation statistics\n----------------------------------------------------------\nStatistic           Value  Statistic                 Value\n----------------------------------------------------------\nLog likelihood  -104.5279  Included observations        29\n                           Estimated parameters         21\n                           Akaike info criterion  8.657098\n                           Schwarz criterion      9.647209\n                           Hannan-Quinn criter.   8.967189\n                           AIC (total)            251.0558\n                           BIC (total)            279.7691\n----------------------------------------------------------\nInformation criteria per observation: -2 lnL/n + penalty/n; totals: -2 lnL + penalty.\n\nCorrelogram of residuals\n----------------------------------------\nLag       AC      PAC  Q-stat    Prob\n----------------------------------------\n1    -0.0391  -0.0391  0.1376  0.7107\n2    -0.0122  -0.0137  0.1511  0.9272\n3     0.0884   0.0876   0.872  0.8322\n4    -0.0354   -0.029  0.9888  0.9115\n5     0.0528    0.053  1.2524  0.9398\n6    -0.1133  -0.1195  2.4798  0.8707\n7    -0.0362  -0.0375  2.6063  0.9189\n8     0.1106   0.0972  3.8062  0.8742\n9    -0.0436  -0.0142  3.9948  0.9118\n10   -0.0253  -0.0288   4.059  0.9446\n11    0.0587   0.0488  4.4105  0.9563\n12   -0.1212  -0.1226   5.927  0.9197\n----------------------------------------\nQ-stat: Ljung-Box statistic up to each lag, chi-squared with that many df (no adjustment for\nestimated ARMA terms). Approximate 95% band for AC and PAC: +/- 0.2144.\n\nRESULTS\n============================================================================================\nLag-order selection\n----------------------------------------\nLags     AIC     BIC    HQIC     FPE\n----------------------------------------\n0     1.1776   1.319  1.2219  3.2468\n1     0.2943  0.8601  0.4715  1.3494\n2     0.1435  1.1336  0.4536  1.1884\n----------------------------------------\nSelected by AIC: 2 lag(s).\n\nEquation: unemp\n-------------------------------------------------------------------------\nVariable      Coef.  Std. err.        t  p-value  95% CI low  95% CI high\n-------------------------------------------------------------------------\nconst      0.838867   0.637419    1.316   0.2017   -0.483059     2.160794\nL1.unemp   0.776655   0.187003   4.1532   0.0004    0.388834     1.164475\nL1.gdp     0.104763   0.091364   1.1467   0.2638   -0.084715     0.294241\nL1.infl    0.023086   0.042261   0.5463   0.5904   -0.064558      0.11073\nL2.unemp  -0.319607   0.190579   -1.677   0.1077   -0.714843     0.075629\nL2.gdp     0.179639   0.089821        2    0.058   -0.006639     0.365916\nL2.infl   -0.065688   0.042437  -1.5479   0.1359   -0.153697     0.022322\n-------------------------------------------------------------------------\n\nEquation: gdp\n-------------------------------------------------------------------------\nVariable      Coef.  Std. err.        t  p-value  95% CI low  95% CI high\n-------------------------------------------------------------------------\nconst      1.992209   1.575887   1.2642   0.2194   -1.275979     5.260398\nL1.unemp   0.476377   0.462326   1.0304    0.314   -0.482429     1.435182\nL1.gdp     0.251414   0.225879    1.113   0.2777   -0.217031     0.719859\nL1.infl     -0.0001   0.104482   -0.001   0.9992   -0.216782     0.216582\nL2.unemp   0.277015   0.471166   0.5879   0.5626   -0.700123     1.254154\nL2.gdp    -0.146982   0.222064  -0.6619   0.5149   -0.607513      0.31355\nL2.infl    0.022166   0.104917   0.2113   0.8346   -0.195419     0.239751\n-------------------------------------------------------------------------\n\nEquation: infl\n-------------------------------------------------------------------------\nVariable      Coef.  Std. err.        t  p-value  95% CI low  95% CI high\n-------------------------------------------------------------------------\nconst      3.619524    2.23618   1.6186   0.1198   -1.018029     8.257076\nL1.unemp  -1.670114    0.65604  -2.5458   0.0184   -3.030657    -0.309571\nL1.gdp    -0.389203   0.320522  -1.2143   0.2375   -1.053926     0.275519\nL1.infl    0.451766   0.148259   3.0471   0.0059    0.144295     0.759236\nL2.unemp   2.449654   0.668584   3.6639   0.0014    1.063096     3.836212\nL2.gdp    -0.051458   0.315108  -0.1633   0.8718   -0.704952     0.602036\nL2.infl   -0.049465   0.148877  -0.3323   0.7428   -0.358218     0.259287\n-------------------------------------------------------------------------\n\nGranger causality tests\n----------------------------------------------------------------------------------\nTest           Statistic  p-value  Detail                                         \n----------------------------------------------------------------------------------\ngdp -> unemp      3.2048    0.047  F(2, 66); H0: gdp does not Granger-cause unemp \ninfl -> unemp     1.1986   0.3081  F(2, 66); H0: infl does not Granger-cause unemp\nunemp -> gdp      2.4546   0.0937  F(2, 66); H0: unemp does not Granger-cause gdp \ninfl -> gdp        0.025   0.9753  F(2, 66); H0: infl does not Granger-cause gdp  \nunemp -> infl     6.7302   0.0022  F(2, 66); H0: unemp does not Granger-cause infl\ngdp -> infl       0.8172   0.4461  F(2, 66); H0: gdp does not Granger-cause infl  \n----------------------------------------------------------------------------------\n\nResidual diagnostics and stability\n---------------------------------------------------------------------------------------------------------------------\nTest                              Statistic  p-value  Detail                                                         \n---------------------------------------------------------------------------------------------------------------------\nPortmanteau whiteness (36 df)        25.971   0.8913  H0: no residual autocorrelation                                \nJarque-Bera normality (system)      12.1781   0.0581  H0: normal residuals                                           \nStability: smallest root modulus     1.5519        .  stable if every root lies outside the unit circle (modulus > 1)\n---------------------------------------------------------------------------------------------------------------------\n\nForecast-error variance decomposition at horizon 8 (%)\n----------------------------------------\nVariable  unemp    gdp   infl\n----------------------------------------\nunemp     59.17  37.96   2.87\ngdp       13.54  85.77   0.69\ninfl      25.15  20.25  54.59\n----------------------------------------\nRows: variable forecast; columns: share explained by each shock (Cholesky, in the order the\nvariables were chosen).\n\nTEST REPORTS\n============================================================================================\nCritical values: upper tail for chi2 and F, two-sided for t and N(0,1); for non-standard tests (unit root, cointegration, breaks) the tabulated or simulated values reported by the test. '.' = not available.\n\n[1] gdp -> unemp\n    H0: gdp does not Granger-cause unemp\n    H1: Granger causality\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic                  3.2048  not stated              0.047          .          .          .\n    -------------------------------------------------------------------------------------------------\n    Decision: Reject H0 at the 5% level (p = 0.0470).\n    Note: F(2, 66)\n    Reported in: Granger causality tests\n\n[2] infl -> unemp\n    H0: infl does not Granger-cause unemp\n    H1: Granger causality\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic                  1.1986  F(2, 66)               0.3081   2.384818   3.135918   4.941981\n    -------------------------------------------------------------------------------------------------\n    Decision: Do not reject H0 at the 10% level (p = 0.3081).\n    Note: F(2, 66)\n    Reported in: Granger causality tests\n\n[3] unemp -> gdp\n    H0: unemp does not Granger-cause gdp\n    H1: Granger causality\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic                  2.4546  F(2, 66)               0.0937   2.384818   3.135918   4.941981\n    -------------------------------------------------------------------------------------------------\n    Decision: Reject H0 at the 10% level (p = 0.0937).\n    Note: F(2, 66)\n    Reported in: Granger causality tests\n\n[4] infl -> gdp\n    H0: infl does not Granger-cause gdp\n    H1: Granger causality\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic                   0.025  F(2, 66)               0.9753   2.384818   3.135918   4.941981\n    -------------------------------------------------------------------------------------------------\n    Decision: Do not reject H0 at the 10% level (p = 0.9753).\n    Note: F(2, 66)\n    Reported in: Granger causality tests\n\n[5] unemp -> infl\n    H0: unemp does not Granger-cause infl\n    H1: Granger causality\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic                  6.7302  not stated             0.0022          .          .          .\n    -------------------------------------------------------------------------------------------------\n    Decision: Reject H0 at the 1% level (p = 0.0022).\n    Note: F(2, 66)\n    Reported in: Granger causality tests\n\n[6] gdp -> infl\n    H0: gdp does not Granger-cause infl\n    H1: Granger causality\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic                  0.8172  F(2, 66)               0.4461   2.384818   3.135918   4.941981\n    -------------------------------------------------------------------------------------------------\n    Decision: Do not reject H0 at the 10% level (p = 0.4461).\n    Note: F(2, 66)\n    Reported in: Granger causality tests\n\n[7] Portmanteau whiteness (36 df)\n    H0: no residual autocorrelation\n    H1: the residuals are serially correlated\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic               25.970953  chi2(36)             0.891262  47.212174   50.99846  58.619215\n    -------------------------------------------------------------------------------------------------\n    Decision: Do not reject H0 at the 10% level (p = 0.8913).\n    Reported in: Residual diagnostics and stability\n\n[8] Jarque-Bera normality (system)\n    H0: normal residuals\n    H1: the residuals are not normally distributed\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Statistic               12.178129  chi2(6)              0.058111  10.644641  12.591587  16.811894\n    -------------------------------------------------------------------------------------------------\n    Decision: Reject H0 at the 10% level (p = 0.0581).\n    Reported in: Residual diagnostics and stability\n\n[9] Ljung-Box Q test on the residuals (12 lags)\n    H0: no residual autocorrelation up to lag 12\n    H1: residual autocorrelation\n    -------------------------------------------------------------------------------------------------\n                            Statistic  Distribution            Prob.   10% c.v.    5% c.v.    1% c.v.\n    -------------------------------------------------------------------------------------------------\n    Q-stat (12 lags)          5.92697  chi2(12)             0.919719  18.549348   21.02607  26.216967\n    -------------------------------------------------------------------------------------------------\n    Decision: Do not reject H0 at the 10% level (p = 0.9197).\n    Approximate 95% band for AC and PAC: +/- 0.2144\n\nNOTES\n--------------------------------------------------------------------------------------------\nOrthogonalised impulse responses use the Cholesky ordering of the variable list; bands are\n\u00b11.96 asymptotic standard errors.\n\nCharts produced (see the web page): Response of unemp to a shock in unemp; Response of gdp to a shock in unemp; Response of infl to a shock in unemp; Response of unemp to a shock in gdp; Response of gdp to a shock in gdp; Response of infl to a shock in gdp; Response of unemp to a shock in infl; Response of gdp to a shock in infl; Response of infl to a shock in infl\n"
+ }
+}

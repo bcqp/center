@@ -152,6 +152,15 @@ window.BCQP = {
       "type": "Statistical report",
       "status": "published",
       "summary": "Peer benchmarks and 5 model specifications on 12 variables (1992–2025) for female participation, structure and growth. Bangladesh is above the peer median on 4 of 5 indicators judged."
+    },
+    {
+      "slug": "labor-wages-2026-12-14",
+      "title": "Labor and wages in Bangladesh: latest official data and model results",
+      "date": "2026-12-14",
+      "topic": "Labor and wages",
+      "type": "Data note",
+      "status": "published",
+      "summary": "Official figures on labor and wages for 1995–2025 with vector autoregression results. Unemployment, % of labour force (modelled ILO estimate): 3.78 in 2025 (3.63 in 2024)."
     }
   ],
   "topics": [

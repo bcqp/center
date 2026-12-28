@@ -1,6 +1,22 @@
 {
- "updated": "2026-12-21",
+ "updated": "2026-12-28",
  "briefs": [
+  {
+   "title": "Energy use and electricity in Bangladesh",
+   "date": "2026-12-28",
+   "topic": "Climate and energy",
+   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2024) for electricity, energy mix, imports and growth. The report compares Bangladesh with peer countries on 5 indicators.",
+   "url": "https://bcqp.github.io/center/briefs/energy-and-electricity-2026-11-14.html",
+   "image": "https://bcqp.github.io/center/briefs/energy-and-electricity-2026-11-14/fig1_stylised_facts.png"
+  },
+  {
+   "title": "Domestic savings and the investment gap in Bangladesh",
+   "date": "2026-12-28",
+   "topic": "Growth and structure",
+   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1991–2025) for savings, investment, deposits and growth. The report compares Bangladesh with peer countries on 5 indicators.",
+   "url": "https://bcqp.github.io/center/briefs/savings-and-investment-gap-2026-11-14.html",
+   "image": "https://bcqp.github.io/center/briefs/savings-and-investment-gap-2026-11-14/fig1_stylised_facts.png"
+  },
   {
    "title": "Manufacturing and structural change in Bangladesh",
    "date": "2026-12-21",
@@ -32,22 +48,6 @@
    "summary": "Peer benchmarks and 5 model specifications on 12 variables (1992–2025) for unemployment, youth jobs, participation and growth. The report compares Bangladesh with peer countries on 4 indicators.",
    "url": "https://bcqp.github.io/center/briefs/growth-and-jobs-2026-11-14.html",
    "image": "https://bcqp.github.io/center/briefs/growth-and-jobs-2026-11-14/fig1_stylised_facts.png"
-  },
-  {
-   "title": "Women in the labour force in Bangladesh",
-   "date": "2026-12-14",
-   "topic": "Labor and wages",
-   "summary": "Peer benchmarks and 5 model specifications on 12 variables (1992–2025) for female participation, structure and growth. Bangladesh is above the peer median on 4 of 5 indicators judged.",
-   "url": "https://bcqp.github.io/center/briefs/female-labour-force-participation-2026-11-14.html",
-   "image": "https://bcqp.github.io/center/briefs/female-labour-force-participation-2026-11-14/fig1_stylised_facts.png"
-  },
-  {
-   "title": "Labor and wages in Bangladesh: latest official data and model results",
-   "date": "2026-12-14",
-   "topic": "Labor and wages",
-   "summary": "Official figures on labor and wages for 1995–2025 with vector autoregression results. Unemployment, % of labour force (modelled ILO estimate): 3.78 in 2025 (3.63 in 2024).",
-   "url": "https://bcqp.github.io/center/briefs/labor-wages-2026-12-14.html",
-   "image": "https://bcqp.github.io/center/briefs/labor-wages-2026-12-14/fig1_stylised_facts.png"
   }
  ]
 }
